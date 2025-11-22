@@ -1,0 +1,338 @@
+<!-- ==========================================================
+     ✅ ARCHIVO: index.html (completo, con todas las secciones)
+     📅 Fecha: 2025-10-30
+     ----------------------------------------------------------
+     Propósito:
+     - Recupera TODO el contenido largo que me enviaste.
+     - Funciona al abrir local (doble clic), aunque no cargue i18n.
+     - Compatible con styles.css y scripts.js del 30-10-2025.
+=========================================================== -->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SBELTUS - Salud y Bienestar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <img src="images/logo.png" alt="SBELTUS Logo" />
+    </div>
+
+    <div class="tagline">
+      <p>Salud de manera natural y sostenible</p>
+    </div>
+
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav class="nav">
+      <a href="#hero" data-i18n="menu_home">Inicio</a>
+      <a href="#about" data-i18n="menu_about">Acerca de mí</a>
+      <a href="#results" data-i18n="menu_results">Resultados</a>
+      <a href="#resources" data-i18n="menu_resources">Recursos</a>
+      <a href="#pricing" data-i18n="menu_pricing">Planes</a>
+      <a href="#contact" data-i18n="menu_contact">Contacto</a>
+    </nav>
+
+    <div class="lang-switch">
+      <button onclick="setLanguage('es')">ES</button> |
+      <button onclick="setLanguage('en')">EN</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1 data-i18n="hero_title" style="color:#2E7D32 !important;">
+        Transforma tu vida después de los 50
+      </h1>
+      <p class="hero-subtext">
+        Recupera tu energía, fortalece tu bienestar y descubre que nunca es tarde para sentirte en plenitud.
+        Con un método simple y prudente podrás cuidar tu peso y tu salud después de los 50.
+      </p>
+
+      <div class="hero-logos">
+        <span class="icono-arbol">🌿</span>
+        <img src="images/logo.png" alt="Logo SBELTUS" class="logo-centro" />
+        <span class="icono-arbol">🌿</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section">
+    <div style="max-width:1000px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:flex-start; gap:20px;">
+      <div class="about-image">
+        <img src="images/fernando.jpg" alt="Foto de Fernando - SBELTUS" />
+      </div>
+
+      <div style="flex:2 1 500px;">
+        <!-- ES -->
+        <div data-lang="es">
+          <h2>Acerca de mí</h2>
+          <p>
+            Soy una persona mayor que, como muchas otras, durante años no llevó un estilo de vida saludable en cuanto a alimentación y actividad física. No soy profesional del sector salud: soy ingeniero.
+          </p>
+          <p>
+            Sin embargo, con disciplina y constancia, logré transformar mis hábitos y reducir mi porcentaje de grasa corporal sin perder masa muscular, siguiendo una dieta hipocalórica y un proceso lento pero seguro. Descubrí que no existen atajos ni milagros: lo importante es la paciencia y la constancia.
+          </p>
+          <p>
+            Hoy comparto mi experiencia personal como una forma de inspiración y apoyo para quienes buscan mejorar su bienestar. Mi mensaje es claro: cada persona debe consultar siempre con su médico, nutricionista o especialista de confianza antes de iniciar cualquier proceso de cambio.
+          </p>
+        </div>
+
+        <!-- EN -->
+        <div data-lang="en" style="display:none;">
+          <h2>About me</h2>
+          <p>
+            I am an older adult who, like many others, did not maintain healthy habits for years regarding nutrition and physical activity. I am not a healthcare professional; I am an engineer.
+          </p>
+          <p>
+            However, with discipline and consistency, I managed to transform my habits and reduce my body fat percentage without losing muscle mass, following a hypocaloric diet and a slow but steady process. I discovered there are no shortcuts or miracles — what truly matters is patience and perseverance.
+          </p>
+          <p>
+            Today I share my personal experience as a source of inspiration and support for those seeking to improve their well-being. My message is clear: everyone should always consult their doctor, nutritionist, or trusted specialist before starting any process of change.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- 💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚
+SECCIÓN RESULTADOS – MODELO ESTABLE SINCRONIZADO
+Fecha: 2025-11-14
+Propósito:
+✔ Alinear claves HTML con JSON real (ES/EN)
+✔ Eliminar salto en móvil sin tocar escritorio
+✔ Mantener diseño y estructura original
+✔ Reemplaza totalmente la sección Resultados previa
+💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚💚 -->
+
+<section id="results" class="results-section" style="background-color:#f9f9f9; padding:50px 20px;">
+  <div style="max-width:1000px; margin:0 auto;">
+
+    <h2 data-i18n="results_title"></h2>
+
+    <p data-i18n="results_intro"></p>
+    <p data-i18n="results_paragraph2"></p>
+
+   <div style="text-align:center; margin:30px 0;">
+  <img 
+    src="images/transformacion-obeso-esbelto.png" 
+    width="1800" 
+    height="1200" 
+    style="max-width:300px; width:100%; height:auto; border-radius:12px;">
+  <p style="font-style:italic; color:#2E7D32; margin-top:10px;" data-i18n="results_image_caption"></p>
+  </div>
+
+    <h3 data-i18n="results_sub1"></h3>
+    <p data-i18n="results_text1"></p>
+
+   <figure style="text-align:center; margin:30px auto;">
+  <img 
+    src="images/grasa-subcutanea-visceral-es.jpg"
+    width="1800"
+    height="1200"
+    style="max-width:100%; height:auto; border-radius:10px;">
+  <figcaption style="font-style:italic; color:#555; margin-top:10px;" data-i18n="results_figcaption"></figcaption>
+</figure>
+
+
+    <h3 data-i18n="results_sub2"></h3>
+    <p data-i18n="results_text2"></p>
+
+    <h3 data-i18n="results_sub3"></h3>
+    <p data-i18n="results_text3"></p>
+
+  </div>
+</section>
+
+
+
+    <!-- IMÁGENES DE REFERENCIA -->
+    <figure style="text-align:center; margin:40px auto;">
+      <img src="images/grasa-hombres.jpg" alt="Porcentaje de grasa corporal en hombres" style="max-width:100%; height:auto;">
+      <figcaption style="font-style:italic; color:#555; margin-top:10px;">
+        Referencia visual: porcentajes de grasa corporal en hombres
+      </figcaption>
+    </figure>
+
+    <figure style="text-align:center; margin:40px auto;">
+      <img src="images/grasa-mujeres.jpg" alt="Porcentaje de grasa corporal en mujeres" style="max-width:100%; height:auto;">
+      <figcaption style="font-style:italic; color:#555; margin-top:10px;">
+        Referencia visual: porcentajes de grasa corporal en mujeres
+      </figcaption>
+    </figure>
+
+ <!-- BLOQUE HTML: Actualización de fuente de imágenes – 2025-11-12 -->
+<div class="image-source-note" style="text-align:center; color:#555; font-style:italic; margin-bottom:25px;">
+  Fuente: <strong>BUILTLEAN®</strong>
+</div>
+
+
+    <!-- GRÁFICO -->
+    <figure style="text-align:center; margin:30px auto;">
+      <img src="images/grafico-excel.png" alt="Gráfico de evolución de grasa corporal" style="max-width:100%; height:auto;">
+      <figcaption style="font-style:italic; color:#555;">Evolución semanal de grasa corporal</figcaption>
+    </figure>
+  </section>
+
+<!-- 🌿 SECCIÓN RECURSOS – Ampliada con enlaces adicionales -->
+<section id="resources" class="resources">
+  <h2 style="color:#2E7D32;">Recursos</h2>
+  <p>Encuentra publicaciones científicas, videos y enlaces relacionados con la salud y el bienestar.</p>
+
+  <ul class="resources-list">
+    <li><a href="https://www.who.int/" target="_blank">OMS - Organización Mundial de la Salud</a></li>
+    <li><a href="#" target="_blank">🔗 Enlace adicional 1 (por definir)</a></li>
+    <li><a href="#" target="_blank">🔗 Enlace adicional 2 (por definir)</a></li>
+    <li><a href="#" target="_blank">🔗 Enlace adicional 3 (por definir)</a></li>
+    <li><a href="#" target="_blank">🔗 Enlace adicional 4 (por definir)</a></li>
+  </ul>
+</section>
+
+<!-- PLAN SBELTUS -->
+<section id="pricing" class="pricing">
+  <div class="pricing-header">
+    <h2 style="color:#2E7D32;" data-i18n="plan_title"></h2>
+  </div>
+
+  <p class="plan-description" data-i18n="plan_description"></p>
+
+  <div class="plan-card">
+    <h3>Plan Integral</h3>
+    <ul class="plan-features">
+      <li data-i18n="plan_feature1"></li>
+      <li data-i18n="plan_feature2"></li>
+      <li data-i18n="plan_feature3"></li>
+      <li data-i18n="plan_flat_rate"></li>
+    </ul>
+    <div class="plan-price" data-i18n="plan_price"></div>
+    <button id="paypal-button" class="plan-btn" data-i18n="plan_button"></button>
+  </div>
+</section>
+
+<!-- ===============================
+     FORMULARIO DE CONTACTO – Formspree
+     SBELTUS – 2025-11-19
+================================= -->
+<section id="contact" class="contact">
+  <h2 style="color:#2E7D32;">Contacto</h2>
+
+  <form action="https://formspree.io/f/xzzorozo" method="POST">
+
+    <!-- Redirección al dominio final de SBELTUS -->
+    <input type="hidden" name="_redirect" value="https://sbeltus.com/success.html">
+
+    <input 
+      type="text" 
+      name="name" 
+      placeholder="Ingrese aquí su nombre (*prueba*)" 
+      required
+    />
+
+    <input 
+      type="email" 
+      name="email" 
+      placeholder="Ingrese aquí su correo" 
+      required
+    />
+
+    <textarea 
+      name="message" 
+      placeholder="Ingrese aquí su mensaje" 
+      required
+    ></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- Texto traducible del WhatsApp -->
+<!-- Contenedor conjunto del teléfono + WhatsApp -->
+<div class="contact-phone-container">
+  <p style="margin: 0;">Teléfono: +51 974 198 062</p>
+
+  <a href="https://wa.me/51974198062"
+     class="whatsapp-button"
+     target="_blank"
+     rel="noopener noreferrer">
+    <img src="images/whatsapp.png"
+         alt="WhatsApp"
+         style="width:40px; vertical-align:middle;">
+  </a>
+</div>
+
+</section>
+
+
+
+<!-- 💚 FOOTER AJUSTADO PARA VISIBILIDAD TOTAL EN MÓVIL -->
+<footer class="footer">
+  <div class="footer-top">
+    <p>© 2025 SBELTUS. Todos los derechos reservados.</p>
+  </div>
+
+  <!-- Segunda fila: enlaces legales -->
+  <nav class="legal-links">
+    <a href="/pages/disclaimer">Disclaimer</a>
+    <span>|</span>
+    <a href="/pages/privacy">Privacidad</a>
+    <span>|</span>
+    <a href="/pages/terms">Términos</a>
+  </nav>
+</footer>
+
+  <!-- SDK PAYPAL (si se abre en hosting sí funciona, en local puede no) -->
+  <script src="https://www.paypal.com/sdk/js?client-id=test&currency=USD"></script>
+  <script>
+    if (typeof paypal !== "undefined") {
+      paypal.Buttons({
+        style: { shape: 'pill', color: 'gold', layout: 'vertical', label: 'paypal' },
+        createOrder: (data, actions) => actions.order.create({
+          purchase_units: [{ amount: { value: '50.00' }, description: 'Plan Integral SBELTUS' }]
+        }),
+        onApprove: (data, actions) => actions.order.capture().then(details => {
+          alert('Gracias, ' + details.payer.name.given_name + '! Tu compra fue procesada correctamente.');
+        })
+      }).render('#paypal-button');
+    }
+  </script>
+
+<!-- ============================================
+     CONTROL DE REDIRECCIÓN FORMULARIO SBELTUS
+     Evita pantalla genérica de Formspree
+     Redirige a success.html (SBELTUS)
+     Fecha: 2025-11-19
+=============================================== -->
+<script>
+document.querySelector('#contact form').addEventListener('submit', function (e) {
+  e.preventDefault(); // Evita la página genérica de Formspree
+
+  const form = this;
+
+  fetch(form.action, {
+    method: "POST",
+    body: new FormData(form),
+    headers: { "Accept": "application/json" }
+  })
+  .then(response => {
+    if (response.ok) {
+      // Redirige a tu página de éxito PERSONALIZADA
+      window.location.href = "/success.html";
+    } else {
+      alert("Ocurrió un error al enviar el formulario.");
+    }
+  })
+  .catch(() => alert("No se pudo enviar el formulario. Intente nuevamente."));
+});
+</script>
+
+
+
+
+</body>
+</html>
